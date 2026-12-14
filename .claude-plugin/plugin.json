@@ -1,0 +1,23 @@
+{
+  "name": "m97-website-transformation-workflow",
+  "displayName": "Website Transformation Workflow",
+  "version": "1.0.0",
+  "description": "Transform a dated business website in 7 steps, in plain words, with a before and after audit sheet for owner review.",
+  "author": {
+    "name": "Mustafa Morkas"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/mmsample97/website-transformation-workflow",
+  "repository": "https://github.com/mmsample97/website-transformation-workflow",
+  "documentationUrl": "https://github.com/mmsample97/website-transformation-workflow",
+  "keywords": [
+    "website-redesign",
+    "website-audit",
+    "small-business",
+    "plain-english",
+    "transformation-workflow"
+  ],
+  "privacyPolicyUrl": "https://github.com/mmsample97/website-transformation-workflow#data-handling",
+  "supportUrl": "https://github.com/mmsample97/website-transformation-workflow/issues",
+  "termsOfServiceUrl": "https://github.com/mmsample97/website-transformation-workflow/blob/main/LICENSE"
+}
